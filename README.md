@@ -1,0 +1,1 @@
+This project uses AWS S3 to host a static website, with Terraform automating the creation of cloud resources. Amazon S3 stores the site files and serves them publicly as a static website. IAM is used for secure access control and bucket policies. Terraform manages the entire deployment process, ensuring repeatable, consistent, and automated infrastructure provisioning
